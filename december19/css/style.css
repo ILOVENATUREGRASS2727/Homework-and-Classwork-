@@ -1,8 +1,3 @@
-/* TYPE HERE: part 2 picture in the Word file
-   (from * to .main-nav a.active) */
-
-
-/* Main Layout Wrapper (stacks automatically without @media) */
 .content-wrapper {
   display: flex;
   flex-wrap: wrap;
@@ -15,9 +10,8 @@
   margin: 0 auto;
 }
 
-/* Main Content Area */
 .main-content {
-  flex: 3 1 500px; /* Grows 3x, wraps below sidebar if narrower than 500px */
+  flex: 3 1 500px;
   display: flex;
   flex-direction: column;
   gap: 2rem;
@@ -36,7 +30,6 @@
   color: #0f172a;
 }
 
-/* Flex Card Grid (auto-wraps cards without @media) */
 .card-grid {
   display: flex;
   flex-wrap: wrap;
@@ -45,16 +38,16 @@
 }
 
 .card {
-  flex: 1 1 200px; /* Each card stays at least 200px wide, otherwise wraps */
+  flex: 1 1 200px; 
   background: white;
   padding: 1rem;
   border-radius: 6px;
   border: 1px solid #cbd5e1;
 }
 
-/* Sidebar & Local Navigation */
+
 .sidebar {
-  flex: 1 1 220px; /* Stays at least 220px wide, otherwise wraps */
+  flex: 1 1 220px; 
   background: #f1f5f9;
   padding: 1.5rem;
   border-radius: 8px;
