@@ -1,0 +1,101 @@
+/* TYPE HERE: part 2 picture in the Word file
+   (from * to .main-nav a.active) */
+
+
+/* Main Layout Wrapper (stacks automatically without @media) */
+.content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex: 1;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Main Content Area */
+.main-content {
+  flex: 3 1 500px; /* Grows 3x, wraps below sidebar if narrower than 500px */
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.main-content section {
+  background: #f8fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  scroll-margin-top: 1.5rem;
+}
+
+.main-content h2 {
+  margin-bottom: 0.75rem;
+  color: #0f172a;
+}
+
+/* Flex Card Grid (auto-wraps cards without @media) */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card {
+  flex: 1 1 200px; /* Each card stays at least 200px wide, otherwise wraps */
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+/* Sidebar & Local Navigation */
+.sidebar {
+  flex: 1 1 220px; /* Stays at least 220px wide, otherwise wraps */
+  background: #f1f5f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  position: sticky;
+  top: 1.5rem;
+}
+
+.sidebar h3 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #475569;
+  margin-bottom: 1rem;
+}
+
+.local-nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.local-nav a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  color: #0f172a;
+  text-decoration: none;
+  border-radius: 4px;
+  border-left: 3px solid transparent;
+}
+
+.local-nav a:hover {
+  background: #e2e8f0;
+  border-left-color: #0284c7;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1.25rem;
+  background: #0f172a;
+  color: #cbd5e1;
+}

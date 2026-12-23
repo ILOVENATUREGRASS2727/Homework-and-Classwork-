@@ -1,0 +1,33 @@
+h1 {
+  color: red;
+}
+p {
+  font-size: 18px;
+  color: blue;
+}
+#h1two {
+  color: rgb(127, 186, 26);
+}
+.secondpara {
+  color: rgb(90, 205, 96);
+}
+div p {
+  color: rgb(102, 2, 97);
+}
+
+#iddiv2 > p {
+  color: goldenrod;
+  font-size: larger;
+}
+input[type="text"] {
+  width: 200px;
+  height: 40px;
+  background-color: rgb(214, 15, 108);
+  border: 1px solid blue;
+}
+input[type="email"] {
+  width: 200px;
+  height: 40px;
+  background-color: rgb(27, 158, 246);
+  border: 1px solid rgb(255, 0, 25);
+}
